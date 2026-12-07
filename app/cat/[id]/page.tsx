@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     return {
         title,
         description,
-        openGraph: { title, description, type: 'article', images: [{ url: cat.image_url, alt: cat.cat_name }] },
+        openGraph: { title, description, siteName: 'Stray Opinions', type: 'article', images: [{ url: cat.image_url, alt: cat.cat_name }] },
         twitter: { card: 'summary_large_image', title, description, images: [cat.image_url] },
     };
 }

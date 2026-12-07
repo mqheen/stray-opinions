@@ -8,7 +8,7 @@ const display = Bricolage_Grotesque({ subsets: ['latin'], weight: '800', variabl
 const body = Nunito_Sans({ subsets: ['latin'], weight: ['400', '700'], variable: '--font-body' });
 
 export const metadata: Metadata = {
-    title: 'Bodega Cats of NYC',
+    title: { default: 'Stray Opinions', template: '%s | Stray Opinions' },
     description: 'New York’s cats roast your neighborhood. One cat per block, a fresh roast every day, ranked by your votes.',
 };
 

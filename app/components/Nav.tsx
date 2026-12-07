@@ -73,7 +73,7 @@ export default function Nav() {
                         <circle cx="18" cy="13" r="1.4" fill="var(--ink)" />
                         <path d="M12.6 16 h2.8 l-1.4 1.7 z" fill="var(--red)" stroke="var(--ink)" strokeWidth="0.8" strokeLinejoin="round" />
                     </svg>
-                    Bodega Cats
+                    Stray Opinions
                 </Link>
                 <nav className="nav-links" aria-label="Main" ref={linksRef}>
                     <Link href="/" className={cls('/')} aria-current={pathname === '/' ? 'page' : undefined}>Feed</Link>
