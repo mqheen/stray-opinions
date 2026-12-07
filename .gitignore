@@ -40,3 +40,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editor
+/.idea/
+
+# generated agent files (re-created by next dev)
+AGENTS.md
+CLAUDE.md
