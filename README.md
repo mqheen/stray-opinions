@@ -2,13 +2,11 @@
 
 Stray Opinions is a site of AI-made cats, one per NYC neighborhood, each with a short bio and a one-line roast of its block. Signed-in users vote on the roasts.
 
-## Screenshots
+![The Stray Opinions feed: a hero with the Cat of the Day card, neighborhood filter chips, New and Top sort, a search bar, and the first row of cat photos](docs/screenshots/feed.png)
 
-![The feed, with Cat of the Day, neighborhood chips, sort and search](docs/screenshots/feed.png)
-
-![The neighborhoods leaderboard](docs/screenshots/neighborhoods.png)
-
-![A cat page](docs/screenshots/cat.png)
+| Neighborhoods ranked by roasts | A cat page |
+| --- | --- |
+| ![Neighborhoods leaderboard listing Harlem, Hell's Kitchen and The Bronx with cat counts, upvotes, net score and each neighborhood's top roast](docs/screenshots/neighborhoods.png) | ![Cat page for Ralph, an AI-made tabby in a black jacket from Williamsburg, with its roast, bio and vote buttons](docs/screenshots/cat.png) |
 
 ## Features
 
